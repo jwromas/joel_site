@@ -1,7 +1,7 @@
 [
   {
-    "price": "From $37",
-    "title": "Flight: Tampa \u2192 Atlanta from $37",
+    "price": "From $30",
+    "title": "Flight: Tampa \u2192 Atlanta from $30",
     "origin": "Tampa (TPA)",
     "destination": "Atlanta (ATL)",
     "description": "",
@@ -9,26 +9,8 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $66",
-    "title": "Flight: Miami \u2192 Atlanta from $66",
-    "origin": "Miami (MIA)",
-    "destination": "Atlanta (ATL)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $78",
-    "title": "Flight: Fort Lauderdale \u2192 Atlanta from $78",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "Atlanta (ATL)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $80",
-    "title": "Flight: Orlando \u2192 Atlanta from $80",
+    "price": "From $48",
+    "title": "Flight: Orlando \u2192 Atlanta from $48",
     "origin": "Orlando (MCO)",
     "destination": "Atlanta (ATL)",
     "description": "",
@@ -36,17 +18,26 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $104",
-    "title": "Flight: Tampa \u2192 Denver from $104",
-    "origin": "Tampa (TPA)",
-    "destination": "Denver (DEN)",
+    "price": "From $49",
+    "title": "Flight: Fort Lauderdale \u2192 Atlanta from $49",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "Atlanta (ATL)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $110",
-    "title": "Flight: Miami \u2192 San Juan from $110",
+    "price": "From $70",
+    "title": "Flight: Miami \u2192 Atlanta from $70",
+    "origin": "Miami (MIA)",
+    "destination": "Atlanta (ATL)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $115",
+    "title": "Flight: Miami \u2192 San Juan from $115",
     "origin": "Miami (MIA)",
     "destination": "San Juan (SJU)",
     "description": "",
@@ -54,170 +45,98 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $134",
-    "title": "Flight: Jacksonville \u2192 San Juan from $134",
+    "price": "From $138",
+    "title": "Flight: Fort Lauderdale \u2192 San Juan from $138",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "San Juan (SJU)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $141",
+    "title": "Flight: Orlando \u2192 New York from $141",
+    "origin": "Orlando (MCO)",
+    "destination": "New York (NYC)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $149",
+    "title": "Flight: Jacksonville \u2192 New York from $149",
     "origin": "Jacksonville (JAX)",
-    "destination": "San Juan (SJU)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $139",
-    "title": "Flight: Miami \u2192 New York from $139",
-    "origin": "Miami (MIA)",
     "destination": "New York (NYC)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $139",
-    "title": "Flight: Orlando \u2192 San Juan from $139",
-    "origin": "Orlando (MCO)",
-    "destination": "San Juan (SJU)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $141",
-    "title": "Flight: Fort Lauderdale \u2192 New York from $141",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "New York (NYC)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $141",
-    "title": "Flight: Fort Myers \u2192 New York from $141",
-    "origin": "Fort Myers (RSW)",
-    "destination": "New York (NYC)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $142",
-    "title": "Flight: Miami \u2192 Denver from $142",
-    "origin": "Miami (MIA)",
+    "price": "From $152",
+    "title": "Flight: Tampa \u2192 Denver from $152",
+    "origin": "Tampa (TPA)",
     "destination": "Denver (DEN)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $143",
-    "title": "Flight: Fort Lauderdale \u2192 San Juan from $143",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "San Juan (SJU)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $145",
-    "title": "Flight: Orlando \u2192 New York from $145",
-    "origin": "Orlando (MCO)",
+    "price": "From $157",
+    "title": "Flight: Miami \u2192 New York from $157",
+    "origin": "Miami (MIA)",
     "destination": "New York (NYC)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $166",
-    "title": "Flight: Tampa \u2192 San Juan from $166",
-    "origin": "Tampa (TPA)",
-    "destination": "San Juan (SJU)",
+    "price": "From $158",
+    "title": "Flight: Fort Lauderdale \u2192 Las Vegas from $158",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "Las Vegas (LAS)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $171",
-    "title": "Flight: Fort Lauderdale \u2192 Los Angeles from $171",
+    "price": "From $159",
+    "title": "Flight: Tampa \u2192 New York from $159",
+    "origin": "Tampa (TPA)",
+    "destination": "New York (NYC)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $167",
+    "title": "Flight: Fort Lauderdale \u2192 Phoenix from $167",
     "origin": "Fort Lauderdale (FLL)",
-    "destination": "Los Angeles (LAX)",
+    "destination": "Phoenix (PHX)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $169",
+    "title": "Flight: Fort Lauderdale \u2192 New York from $169",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "New York (NYC)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $170",
+    "title": "Flight: Tampa \u2192 San Juan from $170",
+    "origin": "Tampa (TPA)",
+    "destination": "San Juan (SJU)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
     "price": "From $177",
-    "title": "Flight: Miami \u2192 Las Vegas from $177",
-    "origin": "Miami (MIA)",
-    "destination": "Las Vegas (LAS)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $182",
-    "title": "Flight: Fort Lauderdale \u2192 Las Vegas from $182",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "Las Vegas (LAS)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $184",
-    "title": "Flight: Tampa \u2192 New York from $184",
-    "origin": "Tampa (TPA)",
-    "destination": "New York (NYC)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $189",
-    "title": "Flight: Orlando \u2192 Denver from $189",
-    "origin": "Orlando (MCO)",
-    "destination": "Denver (DEN)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $197",
-    "title": "Flight: Fort Lauderdale \u2192 Phoenix from $197",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "Phoenix (PHX)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $200",
-    "title": "Flight: Miami \u2192 Los Angeles from $200",
-    "origin": "Miami (MIA)",
-    "destination": "Los Angeles (LAX)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $201",
-    "title": "Flight: Tampa \u2192 Salt Lake City from $201",
-    "origin": "Tampa (TPA)",
-    "destination": "Salt Lake City (SLC)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $216",
-    "title": "Flight: Orlando \u2192 Las Vegas from $216",
-    "origin": "Orlando (MCO)",
-    "destination": "Las Vegas (LAS)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $221",
-    "title": "Flight: Jacksonville \u2192 Atlanta from $221",
+    "title": "Flight: Jacksonville \u2192 Atlanta from $177",
     "origin": "Jacksonville (JAX)",
     "destination": "Atlanta (ATL)",
     "description": "",
@@ -225,206 +144,233 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $229",
-    "title": "Flight: Fort Lauderdale \u2192 Denver from $229",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "Denver (DEN)",
+    "price": "From $182",
+    "title": "Flight: Orlando \u2192 San Juan from $182",
+    "origin": "Orlando (MCO)",
+    "destination": "San Juan (SJU)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $230",
-    "title": "Flight: Tampa \u2192 Las Vegas from $230",
-    "origin": "Tampa (TPA)",
+    "price": "From $204",
+    "title": "Flight: Fort Lauderdale \u2192 Los Angeles from $204",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "Los Angeles (LAX)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $209",
+    "title": "Flight: Orlando \u2192 Las Vegas from $209",
+    "origin": "Orlando (MCO)",
     "destination": "Las Vegas (LAS)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $236",
-    "title": "Flight: Tampa \u2192 Los Angeles from $236",
-    "origin": "Tampa (TPA)",
+    "price": "From $212",
+    "title": "Flight: Jacksonville \u2192 San Juan from $212",
+    "origin": "Jacksonville (JAX)",
+    "destination": "San Juan (SJU)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $215",
+    "title": "Flight: Miami \u2192 Los Angeles from $215",
+    "origin": "Miami (MIA)",
     "destination": "Los Angeles (LAX)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $225",
+    "title": "Flight: Miami \u2192 Denver from $225",
+    "origin": "Miami (MIA)",
+    "destination": "Denver (DEN)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $237",
+    "title": "Flight: Miami \u2192 Las Vegas from $237",
+    "origin": "Miami (MIA)",
+    "destination": "Las Vegas (LAS)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $239",
+    "title": "Flight: Fort Myers \u2192 San Francisco from $239",
+    "origin": "Fort Myers (RSW)",
+    "destination": "San Francisco (SFO)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
     "price": "From $248",
-    "title": "Flight: Orlando \u2192 Los Angeles from $248",
+    "title": "Flight: Orlando \u2192 Denver from $248",
     "origin": "Orlando (MCO)",
-    "destination": "Los Angeles (LAX)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $249",
-    "title": "Flight: Jacksonville \u2192 New York from $249",
-    "origin": "Jacksonville (JAX)",
-    "destination": "New York (NYC)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $252",
-    "title": "Flight: Miami \u2192 Phoenix from $252",
-    "origin": "Miami (MIA)",
-    "destination": "Phoenix (PHX)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $259",
-    "title": "Flight: Tampa \u2192 Bogota from $259",
-    "origin": "Tampa (TPA)",
-    "destination": "Bogota (BOG)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $264",
-    "title": "Flight: Miami \u2192 San Francisco from $264",
-    "origin": "Miami (MIA)",
-    "destination": "San Francisco (SFO)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $264",
-    "title": "Flight: Miami \u2192 Nassau from $264",
-    "origin": "Miami (MIA)",
-    "destination": "Nassau (NAS)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $267",
-    "title": "Flight: Orlando \u2192 Salt Lake City from $267",
-    "origin": "Orlando (MCO)",
-    "destination": "Salt Lake City (SLC)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $274",
-    "title": "Flight: Miami \u2192 Salt Lake City from $274",
-    "origin": "Miami (MIA)",
-    "destination": "Salt Lake City (SLC)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $275",
-    "title": "Flight: Fort Lauderdale \u2192 Nassau from $275",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "Nassau (NAS)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $301",
-    "title": "Flight: Orlando \u2192 St. Croix from $301",
-    "origin": "Orlando (MCO)",
-    "destination": "St. Croix (STX)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $310",
-    "title": "Flight: Tampa \u2192 San Francisco from $310",
-    "origin": "Tampa (TPA)",
-    "destination": "San Francisco (SFO)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $312",
-    "title": "Flight: Fort Myers \u2192 Las Vegas from $312",
-    "origin": "Fort Myers (RSW)",
-    "destination": "Las Vegas (LAS)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $326",
-    "title": "Flight: Jacksonville \u2192 Los Angeles from $326",
-    "origin": "Jacksonville (JAX)",
-    "destination": "Los Angeles (LAX)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $330",
-    "title": "Flight: Fort Lauderdale \u2192 San Francisco from $330",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "San Francisco (SFO)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $332",
-    "title": "Flight: Jacksonville \u2192 Honolulu from $332",
-    "origin": "Jacksonville (JAX)",
-    "destination": "Honolulu (HNL)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $336",
-    "title": "Flight: Miami \u2192 Bogota from $336",
-    "origin": "Miami (MIA)",
-    "destination": "Bogota (BOG)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $338",
-    "title": "Flight: Miami \u2192 Seattle from $338",
-    "origin": "Miami (MIA)",
-    "destination": "Seattle (SEA)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $346",
-    "title": "Flight: Orlando \u2192 San Francisco from $346",
-    "origin": "Orlando (MCO)",
-    "destination": "San Francisco (SFO)",
-    "description": "",
-    "link": "https://aviasales.tpo.lv/2GVGFfSj",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $359",
-    "title": "Flight: Fort Myers \u2192 Denver from $359",
-    "origin": "Fort Myers (RSW)",
     "destination": "Denver (DEN)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $359",
-    "title": "Flight: Miami \u2192 Cancun from $359",
+    "price": "From $251",
+    "title": "Flight: Fort Myers \u2192 New York from $251",
+    "origin": "Fort Myers (RSW)",
+    "destination": "New York (NYC)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $256",
+    "title": "Flight: Fort Myers \u2192 Cancun from $256",
+    "origin": "Fort Myers (RSW)",
+    "destination": "Cancun (CUN)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $258",
+    "title": "Flight: Fort Lauderdale \u2192 Salt Lake City from $258",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "Salt Lake City (SLC)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $259",
+    "title": "Flight: Tampa \u2192 Los Angeles from $259",
+    "origin": "Tampa (TPA)",
+    "destination": "Los Angeles (LAX)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $259",
+    "title": "Flight: Tampa \u2192 Phoenix from $259",
+    "origin": "Tampa (TPA)",
+    "destination": "Phoenix (PHX)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $260",
+    "title": "Flight: Orlando \u2192 Phoenix from $260",
+    "origin": "Orlando (MCO)",
+    "destination": "Phoenix (PHX)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $260",
+    "title": "Flight: Jacksonville \u2192 Denver from $260",
+    "origin": "Jacksonville (JAX)",
+    "destination": "Denver (DEN)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $270",
+    "title": "Flight: Orlando \u2192 San Francisco from $270",
+    "origin": "Orlando (MCO)",
+    "destination": "San Francisco (SFO)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $281",
+    "title": "Flight: Miami \u2192 Bogota from $281",
+    "origin": "Miami (MIA)",
+    "destination": "Bogota (BOG)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $283",
+    "title": "Flight: Tampa \u2192 Nassau from $283",
+    "origin": "Tampa (TPA)",
+    "destination": "Nassau (NAS)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $284",
+    "title": "Flight: Miami \u2192 Nassau from $284",
+    "origin": "Miami (MIA)",
+    "destination": "Nassau (NAS)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $288",
+    "title": "Flight: Tampa \u2192 San Francisco from $288",
+    "origin": "Tampa (TPA)",
+    "destination": "San Francisco (SFO)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $294",
+    "title": "Flight: Fort Lauderdale \u2192 San Francisco from $294",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "San Francisco (SFO)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $298",
+    "title": "Flight: Fort Lauderdale \u2192 Nassau from $298",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "Nassau (NAS)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $300",
+    "title": "Flight: Fort Lauderdale \u2192 Denver from $300",
+    "origin": "Fort Lauderdale (FLL)",
+    "destination": "Denver (DEN)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $306",
+    "title": "Flight: Miami \u2192 San Francisco from $306",
+    "origin": "Miami (MIA)",
+    "destination": "San Francisco (SFO)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $311",
+    "title": "Flight: Miami \u2192 Cancun from $311",
     "origin": "Miami (MIA)",
     "destination": "Cancun (CUN)",
     "description": "",
@@ -432,19 +378,73 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $364",
-    "title": "Flight: Fort Lauderdale \u2192 Bogota from $364",
-    "origin": "Fort Lauderdale (FLL)",
-    "destination": "Bogota (BOG)",
+    "price": "From $321",
+    "title": "Flight: Tampa \u2192 Las Vegas from $321",
+    "origin": "Tampa (TPA)",
+    "destination": "Las Vegas (LAS)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $372",
-    "title": "Flight: Fort Lauderdale \u2192 Seattle from $372",
-    "origin": "Fort Lauderdale (FLL)",
+    "price": "From $322",
+    "title": "Flight: Miami \u2192 Panama City from $322",
+    "origin": "Miami (MIA)",
+    "destination": "Panama City (PTY)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $329",
+    "title": "Flight: Miami \u2192 Salt Lake City from $329",
+    "origin": "Miami (MIA)",
+    "destination": "Salt Lake City (SLC)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $331",
+    "title": "Flight: Orlando \u2192 Panama City from $331",
+    "origin": "Orlando (MCO)",
+    "destination": "Panama City (PTY)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $351",
+    "title": "Flight: Jacksonville \u2192 Nassau from $351",
+    "origin": "Jacksonville (JAX)",
+    "destination": "Nassau (NAS)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $353",
+    "title": "Flight: Jacksonville \u2192 Honolulu from $353",
+    "origin": "Jacksonville (JAX)",
+    "destination": "Honolulu (HNL)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $359",
+    "title": "Flight: Miami \u2192 Seattle from $359",
+    "origin": "Miami (MIA)",
     "destination": "Seattle (SEA)",
+    "description": "",
+    "link": "https://aviasales.tpo.lv/2GVGFfSj",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $361",
+    "title": "Flight: Orlando \u2192 Nassau from $361",
+    "origin": "Orlando (MCO)",
+    "destination": "Nassau (NAS)",
     "description": "",
     "link": "https://aviasales.tpo.lv/2GVGFfSj",
     "source": "Joel Journeys"
@@ -495,37 +495,10 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $5",
-    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Economy Sedan from $5",
-    "origin": "Rome (FCO)",
-    "destination": "Rome Center",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
     "price": "From $6",
     "title": "Chauffeur: New York (JFK) \u2192 Manhattan \u2014 Business Van from $6",
     "origin": "New York (JFK)",
     "destination": "Manhattan",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $6",
-    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Comfort Sedan from $6",
-    "origin": "Rome (FCO)",
-    "destination": "Rome Center",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $6",
-    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 SUV from $6",
-    "origin": "Rome (FCO)",
-    "destination": "Rome Center",
     "description": "",
     "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
     "source": "Joel Journeys"
@@ -540,8 +513,8 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $7",
-    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Business Sedan from $7",
+    "price": "From $10",
+    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Minibus from $10",
     "origin": "Rome (FCO)",
     "destination": "Rome Center",
     "description": "",
@@ -549,35 +522,8 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $7",
-    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Van from $7",
-    "origin": "Rome (FCO)",
-    "destination": "Rome Center",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $8",
-    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Business Van from $8",
-    "origin": "Rome (FCO)",
-    "destination": "Rome Center",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $9",
-    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Minibus from $9",
-    "origin": "Rome (FCO)",
-    "destination": "Rome Center",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $15",
-    "title": "Chauffeur: New York (JFK) \u2192 Manhattan \u2014 Bus from $15",
+    "price": "From $16",
+    "title": "Chauffeur: New York (JFK) \u2192 Manhattan \u2014 Bus from $16",
     "origin": "New York (JFK)",
     "destination": "Manhattan",
     "description": "",
@@ -585,8 +531,26 @@
     "source": "Joel Journeys"
   },
   {
+    "price": "From $16",
+    "title": "Chauffeur: Las Vegas (LAS) \u2192 The Strip \u2014 Economy Sedan from $16",
+    "origin": "Las Vegas (LAS)",
+    "destination": "The Strip",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
     "price": "From $18",
-    "title": "Chauffeur: Las Vegas (LAS) \u2192 The Strip \u2014 Economy Sedan from $18",
+    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Economy Sedan from $18",
+    "origin": "London (LHR)",
+    "destination": "Central London",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $19",
+    "title": "Chauffeur: Las Vegas (LAS) \u2192 The Strip \u2014 Comfort Sedan from $19",
     "origin": "Las Vegas (LAS)",
     "destination": "The Strip",
     "description": "",
@@ -595,7 +559,16 @@
   },
   {
     "price": "From $19",
-    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Economy Sedan from $19",
+    "title": "Chauffeur: Las Vegas (LAS) \u2192 The Strip \u2014 SUV from $19",
+    "origin": "Las Vegas (LAS)",
+    "destination": "The Strip",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $21",
+    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Comfort Sedan from $21",
     "origin": "London (LHR)",
     "destination": "Central London",
     "description": "",
@@ -603,55 +576,10 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $20",
-    "title": "Chauffeur: San Juan (SJU) \u2192 Old San Juan \u2014 Economy Sedan from $20",
+    "price": "From $21",
+    "title": "Chauffeur: San Juan (SJU) \u2192 Old San Juan \u2014 Economy Sedan from $21",
     "origin": "San Juan (SJU)",
     "destination": "Old San Juan",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $21",
-    "title": "Chauffeur: Las Vegas (LAS) \u2192 The Strip \u2014 Comfort Sedan from $21",
-    "origin": "Las Vegas (LAS)",
-    "destination": "The Strip",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $21",
-    "title": "Chauffeur: Las Vegas (LAS) \u2192 The Strip \u2014 SUV from $21",
-    "origin": "Las Vegas (LAS)",
-    "destination": "The Strip",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $21",
-    "title": "Chauffeur: Nassau (NAS) \u2192 Paradise Island \u2014 Economy Sedan from $21",
-    "origin": "Nassau (NAS)",
-    "destination": "Paradise Island",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $21",
-    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Bus from $21",
-    "origin": "Rome (FCO)",
-    "destination": "Rome Center",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $22",
-    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Comfort Sedan from $22",
-    "origin": "London (LHR)",
-    "destination": "Central London",
     "description": "",
     "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
     "source": "Joel Journeys"
@@ -675,8 +603,35 @@
     "source": "Joel Journeys"
   },
   {
+    "price": "From $23",
+    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Business Sedan from $23",
+    "origin": "London (LHR)",
+    "destination": "Central London",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $23",
+    "title": "Chauffeur: Nassau (NAS) \u2192 Paradise Island \u2014 Economy Sedan from $23",
+    "origin": "Nassau (NAS)",
+    "destination": "Paradise Island",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $23",
+    "title": "Chauffeur: Rome (FCO) \u2192 Rome Center \u2014 Bus from $23",
+    "origin": "Rome (FCO)",
+    "destination": "Rome Center",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
     "price": "From $24",
-    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Business Sedan from $24",
+    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Van from $24",
     "origin": "London (LHR)",
     "destination": "Central London",
     "description": "",
@@ -693,24 +648,6 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $24",
-    "title": "Chauffeur: San Juan (SJU) \u2192 Old San Juan \u2014 SUV from $24",
-    "origin": "San Juan (SJU)",
-    "destination": "Old San Juan",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $25",
-    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Van from $25",
-    "origin": "London (LHR)",
-    "destination": "Central London",
-    "description": "",
-    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
-    "source": "Joel Journeys"
-  },
-  {
     "price": "From $25",
     "title": "Chauffeur: Dubai (DXB) \u2192 Dubai Marina \u2014 Comfort Sedan from $25",
     "origin": "Dubai (DXB)",
@@ -720,19 +657,73 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $1",
-    "title": "Montmartre and Sacr\u00e9-C\u0153ur Walking Tour with a Local Guide",
-    "origin": "Any",
-    "destination": "Paris",
+    "price": "From $25",
+    "title": "Chauffeur: San Juan (SJU) \u2192 Old San Juan \u2014 SUV from $25",
+    "origin": "San Juan (SJU)",
+    "destination": "Old San Juan",
     "description": "",
-    "link": "https://vi.me/s/joel-journeys-vip",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
     "source": "Joel Journeys"
   },
   {
-    "price": "From $1",
-    "title": "St. Peter's Basilica: Digital Audio Guide for Smartphones",
+    "price": "From $26",
+    "title": "Chauffeur: Dubai (DXB) \u2192 Dubai Marina \u2014 SUV from $26",
+    "origin": "Dubai (DXB)",
+    "destination": "Dubai Marina",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $27",
+    "title": "Chauffeur: Nassau (NAS) \u2192 Paradise Island \u2014 Comfort Sedan from $27",
+    "origin": "Nassau (NAS)",
+    "destination": "Paradise Island",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $28",
+    "title": "Chauffeur: London (LHR) \u2192 Central London \u2014 Business Van from $28",
+    "origin": "London (LHR)",
+    "destination": "Central London",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $28",
+    "title": "Chauffeur: Dubai (DXB) \u2192 Dubai Marina \u2014 Business Sedan from $28",
+    "origin": "Dubai (DXB)",
+    "destination": "Dubai Marina",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $28",
+    "title": "Chauffeur: Nassau (NAS) \u2192 Paradise Island \u2014 SUV from $28",
+    "origin": "Nassau (NAS)",
+    "destination": "Paradise Island",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $29",
+    "title": "Chauffeur: Dubai (DXB) \u2192 Dubai Marina \u2014 Van from $29",
+    "origin": "Dubai (DXB)",
+    "destination": "Dubai Marina",
+    "description": "",
+    "link": "https://gettransfer.tpo.lv/WQdyH8Vd",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $3",
+    "title": "Paris: NEW Christmas Walking Tour with Award-Winning Guide",
     "origin": "Any",
-    "destination": "Rome",
+    "destination": "Paris",
     "description": "",
     "link": "https://vi.me/s/joel-journeys-vip",
     "source": "Joel Journeys"
@@ -742,15 +733,6 @@
     "title": "Paris City Center Free Walking Tour (Tip-Based)",
     "origin": "Any",
     "destination": "Paris",
-    "description": "",
-    "link": "https://vi.me/s/joel-journeys-vip",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $3",
-    "title": "Vip Sunset view Dubai desert safari with Quad live shows buffet",
-    "origin": "Any",
-    "destination": "Dubai",
     "description": "",
     "link": "https://vi.me/s/joel-journeys-vip",
     "source": "Joel Journeys"
@@ -784,6 +766,15 @@
   },
   {
     "price": "From $3",
+    "title": "Barcelona Electric Scooter Tour",
+    "origin": "Any",
+    "destination": "Barcelona",
+    "description": "",
+    "link": "https://vi.me/s/joel-journeys-vip",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $3",
     "title": "Walking tour with Archaeologist",
     "origin": "Any",
     "destination": "Rome",
@@ -792,8 +783,8 @@
     "source": "Joel Journeys"
   },
   {
-    "price": "From $4",
-    "title": "VIP Red Dunes Dubai Desert Safari BBQ Quad Dinner Shows",
+    "price": "From $5",
+    "title": "Royal Desert Adventure with BBQ dinner",
     "origin": "Any",
     "destination": "Dubai",
     "description": "",
@@ -802,7 +793,16 @@
   },
   {
     "price": "From $5",
-    "title": "Royal Desert Adventure with BBQ dinner",
+    "title": "Premium Desert Safari Dubai with Quad Bike, BBQ Dinner and Shows",
+    "origin": "Any",
+    "destination": "Dubai",
+    "description": "",
+    "link": "https://vi.me/s/joel-journeys-vip",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "From $5",
+    "title": "Dubai Al Shindagha Museum Admission Ticket",
     "origin": "Any",
     "destination": "Dubai",
     "description": "",
@@ -830,15 +830,6 @@
   {
     "price": "From $6",
     "title": "Shared Cancun Airport Transfer to Moon Palace Hotel",
-    "origin": "Any",
-    "destination": "Cancun",
-    "description": "",
-    "link": "https://vi.me/s/joel-journeys-vip",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "From $7",
-    "title": "Shared transportation in Cancun",
     "origin": "Any",
     "destination": "Cancun",
     "description": "",
@@ -1117,15 +1108,6 @@
   },
   {
     "price": "Check website",
-    "title": "Arts & Theatre: Awakening | Official Wynn-Encore Ticket + Hotel Packages \u2014 Check website",
-    "origin": "Las Vegas, NV",
-    "destination": "Las Vegas, NV",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
     "title": "Arts & Theatre: WOW - The Vegas Spectacular | Official Rio Ticket + Hotel Packages \u2014 Check website",
     "origin": "Las Vegas, NV",
     "destination": "Las Vegas, NV",
@@ -1189,24 +1171,6 @@
   },
   {
     "price": "Check website",
-    "title": "Sports: 2026 Ball State Women's Volleyball Season Tickets \u2014 Check website",
-    "origin": "Muncie, IN",
-    "destination": "Muncie, IN",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
-    "title": "Arts & Theatre: Alabama Ballet | Official BJCC Ticket + Hotel Packages \u2014 Check website",
-    "origin": "Birmingham, AL",
-    "destination": "Birmingham, AL",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
     "title": "Music: Donny Osmond | Official Caesars Ticket + Hotel Packages \u2014 Check website",
     "origin": "Las Vegas, NV",
     "destination": "Las Vegas, NV",
@@ -1216,18 +1180,18 @@
   },
   {
     "price": "Check website",
-    "title": "Sports: New Ryan Field Season Tickets \u2014 Check website",
-    "origin": "Evanston, IL",
-    "destination": "Evanston, IL",
+    "title": "Arts & Theatre: Mamma Mia! (Touring) | Official BJCC Ticket + Hotel Packages \u2014 Check website",
+    "origin": "Birmingham, AL",
+    "destination": "Birmingham, AL",
     "description": "",
     "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
     "source": "Joel Journeys"
   },
   {
     "price": "Check website",
-    "title": "Sports: 2026 Iowa State Football Mini Packs \u2014 Check website",
-    "origin": "Ames, IA",
-    "destination": "Ames, IA",
+    "title": "Sports: New Ryan Field Season Tickets \u2014 Check website",
+    "origin": "Evanston, IL",
+    "destination": "Evanston, IL",
     "description": "",
     "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
     "source": "Joel Journeys"
@@ -1253,15 +1217,6 @@
   {
     "price": "Check website",
     "title": "Sports: 2026-27 Morgan State Bear Pass \u2014 Check website",
-    "origin": "Baltimore, MD",
-    "destination": "Baltimore, MD",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
-    "title": "Sports: Morgan State Bears Football Season Ticket 2026 \u2014 Check website",
     "origin": "Baltimore, MD",
     "destination": "Baltimore, MD",
     "description": "",
@@ -1297,6 +1252,15 @@
   },
   {
     "price": "Check website",
+    "title": "Sports: Tennessee Football Season Ticket Interest Form \u2014 Check website",
+    "origin": "Knoxville, TN",
+    "destination": "Knoxville, TN",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
     "title": "Music: Community Concerts of the Grand Valley 26-27 \u2014 Check website",
     "origin": "Grand Junction, CO",
     "destination": "Grand Junction, CO",
@@ -1306,7 +1270,34 @@
   },
   {
     "price": "Check website",
-    "title": "Film: Everest: The Other Side: The IMAX Experience \u2014 Check website",
+    "title": "Arts & Theatre: The Greatest Christmas Show | Official Caesars Ticket + Hotel Packages \u2014 Check website",
+    "origin": "Reno, NV",
+    "destination": "Reno, NV",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
+    "title": "Sports: ELMIRA AVIATORS 2026-2027 Season Tickets \u2014 Check website",
+    "origin": "Elmira, NY",
+    "destination": "Elmira, NY",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
+    "title": "Sports: Oakland University Golden Grizzlies Mens Basketball \u2014 Check website",
+    "origin": "Rochester, MI",
+    "destination": "Rochester, MI",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
+    "title": "Film: Godzilla Minus Zero: The IMAX Experience \u2014 Check website",
     "origin": "Atlantic City, NJ",
     "destination": "Atlantic City, NJ",
     "description": "",
@@ -1315,16 +1306,7 @@
   },
   {
     "price": "Check website",
-    "title": "Film: Abbott & Costello Meet Frankenstein - The 2026 Horrorthon \u2014 Check website",
-    "origin": "Middletown, NY",
-    "destination": "Middletown, NY",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
-    "title": "Film: Once Upon A Time In Hollywood: The Imax Experience \u2014 Check website",
+    "title": "Film: Dune: Part Two Reissue (2026) \u2014 Check website",
     "origin": "Atlantic City, NJ",
     "destination": "Atlantic City, NJ",
     "description": "",
@@ -1333,18 +1315,63 @@
   },
   {
     "price": "Check website",
-    "title": "Film: IT'S A MAD,MAD,MAD,MAD WORLD - COMES BACK TO PALM SPRINGS! (FILM) \u2014 Check website",
-    "origin": "Palm Springs, CA",
-    "destination": "Palm Springs, CA",
+    "title": "Film: Dune: Part One Reissue (2026) \u2014 Check website",
+    "origin": "Atlantic City, NJ",
+    "destination": "Atlantic City, NJ",
     "description": "",
     "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
     "source": "Joel Journeys"
   },
   {
     "price": "Check website",
-    "title": "Film: Warren Miller's Days Off \u2014 Check website",
-    "origin": "Milwaukee, WI",
-    "destination": "Milwaukee, WI",
+    "title": "Film: Beneath the Blue Suburban Skies \u2014 Check website",
+    "origin": "Tucson, AZ",
+    "destination": "Tucson, AZ",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
+    "title": "Film: Jim Henson's Labyrinth: In Concert 40th Anniversary \u2014 Check website",
+    "origin": "Chattanooga, TN",
+    "destination": "Chattanooga, TN",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
+    "title": "Film: ChiTown Drive-In Presents - Sinners \u2014 Check website",
+    "origin": "Chicago, IL",
+    "destination": "Chicago, IL",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
+    "title": "Film: Singin' In the Rain \u2014 Check website",
+    "origin": "Sacramento, CA",
+    "destination": "Sacramento, CA",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
+    "title": "Film: ChiTown Drive-In Presents - A Quiet Place (The Original) \u2014 Check website",
+    "origin": "Chicago, IL",
+    "destination": "Chicago, IL",
+    "description": "",
+    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
+    "source": "Joel Journeys"
+  },
+  {
+    "price": "Check website",
+    "title": "Film: Ultimate 4D Experience \u2014 Check website",
+    "origin": "Las Vegas, NV",
+    "destination": "Las Vegas, NV",
     "description": "",
     "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
     "source": "Joel Journeys"
@@ -1352,44 +1379,8 @@
   {
     "price": "Check website",
     "title": "Film: Rocky In Concert \u2014 Check website",
-    "origin": "Wallingford, CT",
-    "destination": "Wallingford, CT",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
-    "title": "Film: ChiTown Drive-In Presents - Coco \u2014 Check website",
-    "origin": "Chicago, IL",
-    "destination": "Chicago, IL",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
-    "title": "Film: Once Upon A Time In Hollywood: The Imax Experience \u2014 Check website",
-    "origin": "Atlantic City, NJ",
-    "destination": "Atlantic City, NJ",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
-    "title": "Film: Outlander in Concert \u2014 Check website",
-    "origin": "Chicago, IL",
-    "destination": "Chicago, IL",
-    "description": "",
-    "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
-    "source": "Joel Journeys"
-  },
-  {
-    "price": "Check website",
-    "title": "Film: Jim Henson's Labyrinth: In Concert \u2014 Check website",
-    "origin": "Austin, TX",
-    "destination": "Austin, TX",
+    "origin": "Atlanta, GA",
+    "destination": "Atlanta, GA",
     "description": "",
     "link": "https://c72.travelpayouts.com/click?shmarker=737825&promo_id=1948&source_type=customlink&type=click&custom_url=https%3A%2F%2Fwww.ticketnetwork.com",
     "source": "Joel Journeys"
@@ -1675,7 +1666,7 @@
   },
   {
     "price": "From $3,500",
-    "title": "Private Jet: Los Angeles \u2192 Las Vegas \u2014 Phenom 300 from $3,500 \u2014 Hot Deal",
+    "title": "Private Jet: Los Angeles \u2192 Las Vegas \u2014 Phenom 300 from $3,500",
     "origin": "Los Angeles (VNY)",
     "destination": "Las Vegas (LAS)",
     "description": "",
@@ -1702,7 +1693,7 @@
   },
   {
     "price": "From $5,500",
-    "title": "Private Jet: Miami \u2192 Nassau \u2014 Phenom 300 from $5,500 \u2014 Hot Deal",
+    "title": "Private Jet: Miami \u2192 Nassau \u2014 Phenom 300 from $5,500",
     "origin": "Miami (MIA)",
     "destination": "Nassau (NAS)",
     "description": "",
@@ -1711,7 +1702,7 @@
   },
   {
     "price": "From $6,500",
-    "title": "Private Jet: New York \u2192 Nantucket \u2014 Phenom 300 from $6,500",
+    "title": "Private Jet: New York \u2192 Nantucket \u2014 Phenom 300 from $6,500 \u2014 Hot Deal",
     "origin": "New York (TEB)",
     "destination": "Nantucket (ACK)",
     "description": "",
@@ -1720,7 +1711,7 @@
   },
   {
     "price": "From $7,500",
-    "title": "Private Jet: London \u2192 Geneva \u2014 Citation CJ4 from $7,500 \u2014 Hot Deal",
+    "title": "Private Jet: London \u2192 Geneva \u2014 Citation CJ4 from $7,500",
     "origin": "London (STN)",
     "destination": "Geneva (GVA)",
     "description": "",
@@ -1738,7 +1729,7 @@
   },
   {
     "price": "From $9,500",
-    "title": "Private Jet: Miami \u2192 Cancun \u2014 Citation XLS from $9,500 \u2014 Hot Deal",
+    "title": "Private Jet: Miami \u2192 Cancun \u2014 Citation XLS from $9,500",
     "origin": "Miami (MIA)",
     "destination": "Cancun (CUN)",
     "description": "",
@@ -1756,7 +1747,7 @@
   },
   {
     "price": "From $12,500",
-    "title": "Private Jet: Miami \u2192 San Juan \u2014 Phenom 300 from $12,500",
+    "title": "Private Jet: Miami \u2192 San Juan \u2014 Phenom 300 from $12,500 \u2014 Hot Deal",
     "origin": "Miami (MIA)",
     "destination": "San Juan (SJU)",
     "description": "",
@@ -1801,7 +1792,7 @@
   },
   {
     "price": "From $18,000",
-    "title": "Private Jet: Los Angeles \u2192 Aspen \u2014 Challenger 350 from $18,000",
+    "title": "Private Jet: Los Angeles \u2192 Aspen \u2014 Challenger 350 from $18,000 \u2014 Hot Deal",
     "origin": "Los Angeles (VNY)",
     "destination": "Aspen (ASE)",
     "description": "",
@@ -1819,7 +1810,7 @@
   },
   {
     "price": "From $22,000",
-    "title": "Private Jet: New York \u2192 Aspen \u2014 Citation XLS from $22,000 \u2014 Hot Deal",
+    "title": "Private Jet: New York \u2192 Aspen \u2014 Citation XLS from $22,000",
     "origin": "New York (TEB)",
     "destination": "Aspen (ASE)",
     "description": "",
@@ -1828,7 +1819,7 @@
   },
   {
     "price": "From $30,000",
-    "title": "Private Jet: New York \u2192 San Juan \u2014 Falcon 50EX from $30,000 \u2014 Hot Deal",
+    "title": "Private Jet: New York \u2192 San Juan \u2014 Falcon 50EX from $30,000",
     "origin": "New York (TEB)",
     "destination": "San Juan (SJU)",
     "description": "",
@@ -1837,7 +1828,7 @@
   },
   {
     "price": "From $31,500",
-    "title": "Private Jet: New York \u2192 St. Croix \u2014 Falcon 50EX from $31,500",
+    "title": "Private Jet: New York \u2192 St. Croix \u2014 Falcon 50EX from $31,500 \u2014 Hot Deal",
     "origin": "New York (TEB)",
     "destination": "St. Croix (STX)",
     "description": "",
@@ -1864,7 +1855,7 @@
   },
   {
     "price": "From $42,000",
-    "title": "Private Jet: Dubai \u2192 Maldives \u2014 Bombardier Global 6000 from $42,000",
+    "title": "Private Jet: Dubai \u2192 Maldives \u2014 Bombardier Global 6000 from $42,000 \u2014 Hot Deal",
     "origin": "Dubai (DXB)",
     "destination": "Maldives (MLE)",
     "description": "",
@@ -1873,7 +1864,7 @@
   },
   {
     "price": "From $45,000",
-    "title": "Private Jet: Los Angeles \u2192 Honolulu \u2014 Gulfstream G650 from $45,000 \u2014 Hot Deal",
+    "title": "Private Jet: Los Angeles \u2192 Honolulu \u2014 Gulfstream G650 from $45,000",
     "origin": "Los Angeles (VNY)",
     "destination": "Honolulu (HNL)",
     "description": "",
@@ -1891,7 +1882,7 @@
   },
   {
     "price": "From $55,000",
-    "title": "Private Jet: Miami \u2192 Paris \u2014 Gulfstream G550 from $55,000 \u2014 Hot Deal",
+    "title": "Private Jet: Miami \u2192 Paris \u2014 Gulfstream G550 from $55,000",
     "origin": "Miami (MIA)",
     "destination": "Paris (LBG)",
     "description": "",
@@ -1900,7 +1891,7 @@
   },
   {
     "price": "From $58,000",
-    "title": "Private Jet: New York \u2192 Paris \u2014 Bombardier Global 6000 from $58,000",
+    "title": "Private Jet: New York \u2192 Paris \u2014 Bombardier Global 6000 from $58,000 \u2014 Hot Deal",
     "origin": "New York (TEB)",
     "destination": "Paris (LBG)",
     "description": "",
@@ -1909,7 +1900,7 @@
   },
   {
     "price": "From $62,000",
-    "title": "Private Jet: Miami \u2192 Ibiza \u2014 Gulfstream G650 from $62,000 \u2014 Hot Deal",
+    "title": "Private Jet: Miami \u2192 Ibiza \u2014 Gulfstream G650 from $62,000",
     "origin": "Miami (MIA)",
     "destination": "Ibiza (IBZ)",
     "description": "",
@@ -1963,7 +1954,7 @@
   },
   {
     "price": "From $16",
-    "title": "Anne Frank House Entry \u2014 $16",
+    "title": "Anne Frank House Entry \u2014 $16 \u2014 Popular",
     "origin": "Any",
     "destination": "Amsterdam",
     "description": "",
@@ -1972,7 +1963,7 @@
   },
   {
     "price": "From $19",
-    "title": "Colosseum & Roman Forum \u2014 $19",
+    "title": "Colosseum & Roman Forum \u2014 $19 \u2014 Popular",
     "origin": "Any",
     "destination": "Rome",
     "description": "",
@@ -1990,7 +1981,7 @@
   },
   {
     "price": "From $22",
-    "title": "Louvre Museum Skip-the-Line \u2014 $22 \u2014 Popular",
+    "title": "Louvre Museum Skip-the-Line \u2014 $22",
     "origin": "Any",
     "destination": "Paris",
     "description": "",
@@ -1999,7 +1990,7 @@
   },
   {
     "price": "From $25",
-    "title": "Statue of Liberty & Ellis Island \u2014 $25",
+    "title": "Statue of Liberty & Ellis Island \u2014 $25 \u2014 Popular",
     "origin": "Any",
     "destination": "New York",
     "description": "",
@@ -2008,7 +1999,7 @@
   },
   {
     "price": "From $26",
-    "title": "Sagrada Familia Priority Entry \u2014 $26",
+    "title": "Sagrada Familia Priority Entry \u2014 $26 \u2014 Popular",
     "origin": "Any",
     "destination": "Barcelona",
     "description": "",
@@ -2035,7 +2026,7 @@
   },
   {
     "price": "From $30",
-    "title": "Dubai Aquarium Entry \u2014 $30 \u2014 Popular",
+    "title": "Dubai Aquarium Entry \u2014 $30",
     "origin": "Any",
     "destination": "Dubai",
     "description": "",
@@ -2053,7 +2044,7 @@
   },
   {
     "price": "From $34",
-    "title": "Tower of London Entry \u2014 $34",
+    "title": "Tower of London Entry \u2014 $34 \u2014 Popular",
     "origin": "Any",
     "destination": "London",
     "description": "",
