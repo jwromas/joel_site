@@ -657,7 +657,9 @@ async function submitBooking() {
 }
 </script>
 <script>
-fetch('/track', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({page:'book.html', referrer:document.referrer||'direct'})});
+if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+  fetch('/track', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({page:'book.html', referrer:document.referrer||'direct'})}).catch(function(){});
+}
 </script>
 </body>
 </html>

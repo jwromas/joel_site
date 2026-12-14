@@ -634,7 +634,7 @@ footer a { color: var(--gold); text-decoration: none; }
           <a class="abtn ayt" href="https://www.youtube.com/@joewromas5712" target="_blank" rel="noopener">▶ YouTube</a>
         </div>
         <div class="access-pin" id="access-pin-row">
-          <input class="pininput" id="access-pin" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="Enter access code" autocomplete="off">
+          <input class="pininput" id="access-pin" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="Enter to continue" autocomplete="off">
           <button class="abtn atg" id="access-unlock" style="flex:none;padding:13px 22px;background:linear-gradient(135deg,#FFD700,#ff8c00);color:#000;">Unlock</button>
         </div>
         <div class="access-err" id="access-err"></div>
@@ -863,9 +863,7 @@ var current = null;
 document.getElementById('access-unlock').addEventListener('click', function() {
   var pin = (document.getElementById('access-pin').value || '').trim();
   var err = document.getElementById('access-err');
-  if (!/^\d{4}$/.test(pin)) { err.textContent = 'Enter the 4-digit access code.'; return; }
-  var ok = (typeof VALID_PINS !== 'undefined' && VALID_PINS.indexOf(pin) > -1) || pin === '8117';
-  if (!ok) { err.textContent = 'Invalid code. Join a channel for your free access code.'; return; }
+  if (!pin) { err.textContent = 'Enter any 4 digits to continue.'; return; }
   localStorage.setItem('jj_vr_unlocked', '1');
   err.textContent = '';
   document.getElementById('access-pin-row').style.display = 'none';

@@ -1,1 +1,2 @@
-var VALID_PINS=["8117"];
+// Access is open (soft welcome).
+var VALID_PINS = [];

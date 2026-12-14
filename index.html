@@ -12,6 +12,7 @@
     </script>
     <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     <meta name="title" content="Joel Journeys | Bespoke Luxury Travel & Global Logistics">
+    <link rel="canonical" href="https://joeljourneys.com/">
     <meta name="description" content="Curated high-end travel experiences and seamless VIP logistics for the discerning traveler. From private jets to hidden villas, we architect the extraordinary.">
     <meta name="keywords" content="luxury travel, bespoke itineraries, VIP concierge, private jet logistics, luxury travel architect, exclusive destinations, high net worth travel">
 
@@ -269,7 +270,7 @@
 
     <nav id="topnav">
         <div class="nav-inner">
-            <a href="#" class="nav-logo">JOEL JOURNEYS</a>
+            <a href="index.html" class="nav-logo">JOEL JOURNEYS</a>
             <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
             <div class="nav-links" id="nav-links">
                 <a href="#flights">Flights</a>
@@ -289,79 +290,24 @@
     <div id="auth-overlay">
         <div id="auth-box">
             <h2>Welcome to Joel Journeys</h2>
-            <p>Enter your email and verify you are human.</p>
-            <input id="gate-email" class="auth-input" type="email" placeholder="Your email" autocomplete="off">
-            <div id="captcha-box" style="display:flex;align-items:center;justify-content:center;gap:12px;margin:15px 0;padding:14px;border:2px solid #ddd;border-radius:8px;background:#f9f9f9;cursor:pointer;transition:0.3s;user-select:none;" onclick="toggleCaptcha()">
-                <div id="captcha-check" style="width:24px;height:24px;border:2px solid #999;border-radius:4px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;transition:0.3s;flex-shrink:0;">✓</div>
-                <span id="captcha-label" style="font-size:0.95rem;color:#555;font-family:'Inter',sans-serif;">I am not a robot</span>
-                <div id="captcha-spinner" style="display:none;width:24px;height:24px;border:3px solid #ddd;border-top-color:#32a8dd;border-radius:50%;animation:spin 0.8s linear infinite;flex-shrink:0;"></div>
-            </div>
-            <button class="auth-btn" id="gate-btn" onclick="passGate()" disabled style="opacity:0.5;">Enter</button>
-            <div class="auth-error" id="gate-err">Please enter a valid email.</div>
-            <div style="margin-top:20px;border-top:1px solid #eee;padding-top:16px;">
-                <span id="bypass-toggle" style="font-size:0.8rem;color:#999;cursor:pointer;">Bypass</span>
-                <div id="bypass-input-wrap" style="display:none;margin-top:10px;">
-                    <input id="bypass-pin" class="auth-input" type="password" placeholder="Enter bypass PIN" autocomplete="off" style="margin-bottom:8px;">
-                    <button class="auth-btn" onclick="checkBypass()" style="background:#666;">Unlock</button>
-                    <div class="auth-error" id="bypass-err">Invalid PIN.</div>
-                </div>
-            </div>
+            <p>Plan your next escape with us.</p>
+            <input id="gate-email" class="auth-input" type="email" placeholder="Email (optional)" autocomplete="off">
+            <button class="auth-btn" id="gate-btn" onclick="passGate()">Enter</button>
         </div>
     </div>
 
-    <style>@keyframes spin { to { transform: rotate(360deg); } }</style>
-
     <script>
-        let captchaDone = false;
-        function toggleCaptcha() {
-            if (captchaDone) return;
-            const check = document.getElementById('captcha-check');
-            const label = document.getElementById('captcha-label');
-            const spinner = document.getElementById('captcha-spinner');
-            const box = document.getElementById('captcha-box');
-            check.style.display = 'none'; label.style.display = 'none'; spinner.style.display = 'block';
-            box.style.borderColor = '#32a8dd'; box.style.cursor = 'default';
-            setTimeout(function() {
-                spinner.style.display = 'none'; check.style.display = 'flex'; check.style.background = '#32a8dd';
-                check.style.borderColor = '#32a8dd'; check.style.color = '#fff'; label.textContent = 'Verified';
-                label.style.color = '#32a8dd'; captchaDone = true; box.style.borderColor = '#32a8dd';
-                document.getElementById('gate-btn').disabled = false; document.getElementById('gate-btn').style.opacity = '1';
-            }, 1200);
-        }
         function passGate() {
-            const email = document.getElementById('gate-email').value.trim();
-            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { const err = document.getElementById('gate-err'); err.classList.add('show'); setTimeout(() => err.classList.remove('show'), 2000); return; }
-            if (!captchaDone) return;
-            localStorage.setItem('auth_email', email); localStorage.setItem('auth_passed', '1');
-            document.cookie = "auth_passed=1; path=/; max-age=86400; SameSite=Lax";
+            const email = (document.getElementById('gate-email').value || '').trim();
+            if (email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                localStorage.setItem('auth_email', email);
+            }
+            localStorage.setItem('auth_passed', '1');
             document.getElementById('auth-overlay').classList.add('hidden');
         }
-        document.getElementById('gate-email').addEventListener('keydown', function(e) { if (e.key === 'Enter' && captchaDone) passGate(); });
+        document.getElementById('gate-email').addEventListener('keydown', function(e) { if (e.key === 'Enter') passGate(); });
         window.addEventListener('pageshow', function() { if (localStorage.getItem('auth_passed')) { document.getElementById('auth-overlay').classList.add('hidden'); } });
         document.getElementById('gate-email').focus();
-        document.getElementById('bypass-toggle').addEventListener('click', function() { const w = document.getElementById('bypass-input-wrap'); w.style.display = w.style.display === 'none' ? 'block' : 'none'; if (w.style.display === 'block') document.getElementById('bypass-pin').focus(); });
-        document.getElementById('bypass-pin').addEventListener('keydown', function(e) { if (e.key === 'Enter') checkBypass(); });
-        function checkBypass() {
-            if (document.getElementById('bypass-pin').value.trim() === '3030') {
-                document.getElementById('auth-overlay').classList.add('hidden'); localStorage.setItem('auth_passed', '1');
-                document.cookie = "auth_passed=1; path=/; max-age=86400; SameSite=Lax";
-            } else { const err = document.getElementById('bypass-err'); err.classList.add('show'); setTimeout(() => err.classList.remove('show'), 2000); document.getElementById('bypass-pin').value = ''; }
-        }
-        if (window.location.search.includes('logout=1')) { localStorage.removeItem('auth_passed'); localStorage.removeItem('auth_email'); document.cookie = "auth_passed=; path=/; max-age=0"; }
-        if (localStorage.getItem('auth_passed')) { document.getElementById('auth-overlay').classList.add('hidden'); }
-        document.getElementById('nav-toggle').addEventListener('click', function() { document.getElementById('nav-links').classList.toggle('open'); });
-        document.querySelectorAll('#nav-links a').forEach(function(a) { a.addEventListener('click', function() { document.getElementById('nav-links').classList.remove('open'); }); });
-        var backBtn = document.createElement('div'); backBtn.id = 'back-top'; backBtn.innerHTML = '↑'; backBtn.setAttribute('aria-label', 'Back to top'); document.body.appendChild(backBtn);
-        backBtn.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
-        window.addEventListener('scroll', function() { backBtn.classList.toggle('visible', window.scrollY > 400); });
-        var navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
-        window.addEventListener('scroll', function() {
-            var fromTop = window.scrollY + 80;
-            navLinks.forEach(function(link) {
-                var section = document.getElementById(link.getAttribute('href').slice(1));
-                if (section) { link.classList.toggle('active', section.offsetTop <= fromTop && section.offsetTop + section.offsetHeight > fromTop); }
-            });
-        });
     </script>
 
     <div class="hero">
@@ -540,7 +486,7 @@
 <div id="fineprint" style="background:#0a1a2f;padding:30px 20px;text-align:center;border-top:2px solid #c5a059;">
     <div style="max-width:900px;margin:0 auto;">
         <p style="color:rgba(255,255,255,0.5);font-size:0.7rem;line-height:1.8;margin-bottom:10px;"><strong style="color:rgba(255,255,255,0.7);">Legal & Privacy:</strong> Joel Journeys is a digital concierge and referral platform — not a licensed travel agency. We participate in affiliate programs (Travelpayouts, Mavely, Viator, TimeFlys, J&P) and may earn commission on bookings at no extra cost to you. All bookings are with third-party providers subject to their terms. Prices change in real time — verify directly with the provider. We are not liable for cancellations, delays, or any travel-related issues. We collect minimal data (email, chat IDs) for service only; we do not sell your data. By using this site you accept these terms.</p>
-        <p style="color:rgba(255,255,255,0.4);font-size:0.65rem;margin-bottom:8px;"><a href="https://github.com/retard0/joeljourneys/blob/main/DISCLAIMER.md" target="_blank" style="color:#c5a059;text-decoration:none;">Full Disclaimer</a> &nbsp;·&nbsp; <a href="https://github.com/retard0/joeljourneys/blob/main/PRIVACY.md" target="_blank" style="color:#c5a059;text-decoration:none;">Privacy Policy</a> &nbsp;·&nbsp; <a href="https://github.com/retard0/joeljourneys/blob/main/TERMS.md" target="_blank" style="color:#c5a059;text-decoration:none;">Terms of Service</a> &nbsp;·&nbsp; <a href="https://github.com/retard0/joeljourneys" target="_blank" style="color:#c5a059;text-decoration:none;">GitHub</a></p>
+        <p style="color:rgba(255,255,255,0.4);font-size:0.65rem;margin-bottom:8px;"><a href="https://github.com/retard0/joeljourneys/blob/main/DISCLAIMER.md" target="_blank" style="color:#c5a059;text-decoration:none;">Full Disclaimer</a> &nbsp;·&nbsp; <a href="privacy.html" style="color:#c5a059;text-decoration:none;">Privacy Policy</a> &nbsp;·&nbsp; <a href="https://github.com/retard0/joeljourneys/blob/main/TERMS.md" target="_blank" style="color:#c5a059;text-decoration:none;">Terms of Service</a> &nbsp;·&nbsp; <a href="https://github.com/retard0/joeljourneys" target="_blank" style="color:#c5a059;text-decoration:none;">GitHub</a></p>
         <p style="color:rgba(255,255,255,0.3);font-size:0.6rem;letter-spacing:1px;">&copy; 2026 JOEL JOURNEYS &mdash; ALL RIGHTS RESERVED &nbsp;·&nbsp; Contact: j_wromas@yahoo.com</p>
     </div>
 </div>
@@ -643,10 +589,6 @@ document.addEventListener('click', function(e) {
     <div style="font-size:0.85rem;color:rgba(200,220,255,0.7);">By Joe Wromas · LinkedIn</div>
 </div>
 
-<script>
-if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
-  fetch('/track', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({page:'index.html', referrer:document.referrer||'direct'})});
-}
-</script>
+
 </body>
 </html>
