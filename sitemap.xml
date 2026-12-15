@@ -91,4 +91,17 @@
     <priority>0.6</priority>
   </url>
 
+
+  <url>
+    <loc>https://joeljourneys.com/disclaimer.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://joeljourneys.com/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
 </urlset>
